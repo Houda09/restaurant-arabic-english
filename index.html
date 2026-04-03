@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مطعم إمبر | Ember Restaurant</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Language Toggle -->
+    <div class="lang-toggle">
+        <button id="lang-btn" onclick="toggleLang()">English</button>
+    </div>
+
+    <section class="hero">
+        <div class="hero-description">
+            <p class="hero-name">إمبر</p>
+            <h1 class="hero-title" data-ar="طعام شهي وأجواء رائعة" data-en="Delicious Food & Great Atmosphere">طعام شهي وأجواء رائعة</h1>
+            <p class="hero-sub" data-ar="تجربة مطاعم فاخرة في قلب المدينة" data-en="Fine dining experience in the heart of the city">تجربة مطاعم فاخرة في قلب المدينة</p>
+            <button class="hero-btn" data-ar="اكتشف المزيد" data-en="Discover More">اكتشف المزيد</button>
+        </div>
+    </section>
+
+    <section id="intro">
+        <div class="description reveal reveal-left">
+            <h1 data-ar="من نحن" data-en="About Us">من نحن</h1>
+            <p data-ar="مرحباً بكم في مطعم إمبر، حيث تُصنع كل وجبة بأجود المكونات وبشغف حقيقي للنكهة. يجلب طهاتنا سنوات من الخبرة الطهوية لخلق تجربة لا تُنسى في أجواء دافئة وأنيقة. سواء كنتم تنضمون إلينا لغداء عائلي أو احتفال خاص، نعدكم بجعل كل زيارة لحظة لا تُنسى." data-en="Welcome to Ember, where every dish is crafted with the finest ingredients and a passion for flavor. Our chefs bring years of culinary expertise to create an unforgettable dining experience in a warm and elegant atmosphere. Whether you're joining us for a casual lunch or a special celebration, we promise to make every visit memorable.">مرحباً بكم في مطعم إمبر، حيث تُصنع كل وجبة بأجود المكونات وبشغف حقيقي للنكهة. يجلب طهاتنا سنوات من الخبرة الطهوية لخلق تجربة لا تُنسى في أجواء دافئة وأنيقة. سواء كنتم تنضمون إلينا لغداء عائلي أو احتفال خاص، نعدكم بجعل كل زيارة لحظة لا تُنسى.</p>
+            <button class="about-btn" data-ar="قصتنا" data-en="Our Story">قصتنا</button>
+        </div>
+        <img class="reveal reveal-right" src="Download Chef preparing food in the kitchen at the restaurant_ Professional chef cooking, Gourmet chef cooking in a commercial kitchen, AI Generated for free.jfif" alt="Chef at Ember Restaurant">
+    </section>
+    <hr>
+
+    <section class="menu">
+        <h1 class="reveal reveal-up" data-ar="قائمة الطعام" data-en="Our Menu">قائمة الطعام</h1>
+        <p class="menu-sub reveal reveal-up" data-ar="مُعدّة بأفضل المكونات، مستوحاة من نكهات العالم" data-en="Crafted with the finest ingredients, inspired by flavors from around the world">مُعدّة بأفضل المكونات، مستوحاة من نكهات العالم</p>
+        <div class="cards">
+            <div class="card reveal reveal-up" style="--delay: 0s">
+                <img src="img3.jfif" alt="سلمون مشوي">
+                <div class="discription">
+                    <h6 data-ar="سلمون مشوي" data-en="Grilled Salmon">سلمون مشوي</h6>
+                    <p data-ar="فيليه سلمون مع صلصة الزبدة والليمون والخضروات الموسمية" data-en="Pan-seared salmon fillet with lemon butter sauce and seasonal vegetables">فيليه سلمون مع صلصة الزبدة والليمون والخضروات الموسمية</p>
+                    <span class="price">24$</span>
+                </div>
+            </div>
+            <div class="card reveal reveal-up" style="--delay: 0.1s">
+                <img src="img4.jfif" alt="سماش برغر">
+                <div class="discription">
+                    <h6 data-ar="سماش برغر" data-en="Smash Burger">سماش برغر</h6>
+                    <p data-ar="باتي مضغوط مزدوج مع جبن شيدر ومايونيز الكمأة والبصل المكرمل" data-en="Double smashed patty with aged cheddar, caramelized onions and truffle mayo">باتي مضغوط مزدوج مع جبن شيدر ومايونيز الكمأة والبصل المكرمل</p>
+                    <span class="price">18$</span>
+                </div>
+            </div>
+            <div class="card reveal reveal-up" style="--delay: 0.2s">
+                <img src="img5.jfif" alt="فوندو الشوكولاتة">
+                <div class="discription">
+                    <h6 data-ar="فوندو الشوكولاتة" data-en="Chocolate Fondant">فوندو الشوكولاتة</h6>
+                    <p data-ar="كيكة شوكولاتة دافئة بقلب سائل مع آيس كريم الفانيليا" data-en="Warm dark chocolate cake with a molten center, served with vanilla ice cream">كيكة شوكولاتة دافئة بقلب سائل مع آيس كريم الفانيليا</p>
+                    <span class="price">12$</span>
+                </div>
+            </div>
+            <div class="card reveal reveal-up" style="--delay: 0.3s">
+                <img src="img6.jfif" alt="تاكو لحم">
+                <div class="discription">
+                    <h6 data-ar="تاكو لحم" data-en="Beef Tacos">تاكو لحم</h6>
+                    <p data-ar="لحم بقري متبّل ببطء في تورتيلا طري مع صلصة الطماطم والجواكامولي" data-en="Slow-cooked spiced beef in soft tortillas with fresh salsa and guacamole">لحم بقري متبّل ببطء في تورتيلا طري مع صلصة الطماطم والجواكامولي</p>
+                    <span class="price">16$</span>
+                </div>
+            </div>
+        </div>
+        <div class="cardss">
+            <div class="card reveal reveal-up" style="--delay: 0.1s">
+                <img src="img7.jfif" alt="باستا الكمأة">
+                <div class="discription">
+                    <h6 data-ar="باستا الكمأة" data-en="Truffle Pasta">باستا الكمأة</h6>
+                    <p data-ar="تالياتيلي طازج مع صلصة كريمة الكمأة السوداء وشرائح البارميزان" data-en="Fresh tagliatelle with black truffle cream sauce and parmesan shavings">تالياتيلي طازج مع صلصة كريمة الكمأة السوداء وشرائح البارميزان</p>
+                    <span class="price">22$</span>
+                </div>
+            </div>
+            <div class="card reveal reveal-up" style="--delay: 0.2s">
+                <img src="img8.jfif" alt="طبق سوشي">
+                <div class="discription">
+                    <h6 data-ar="طبق سوشي" data-en="Sushi Platter">طبق سوشي</h6>
+                    <p data-ar="تشكيلة الشيف من 12 قطعة نيجيري وماكي فاخرة مع الواسابي والزنجبيل" data-en="Chef's selection of 12 premium nigiri and maki rolls with wasabi and ginger">تشكيلة الشيف من 12 قطعة نيجيري وماكي فاخرة مع الواسابي والزنجبيل</p>
+                    <span class="price">32$</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <br>
+    <hr>
+
+    <section class="customer">
+        <h1 class="reveal reveal-up" data-ar="آراء العملاء" data-en="Customer Reviews">آراء العملاء</h1>
+        <p class="menu-sub reveal reveal-up" data-ar="ما يقوله ضيوفنا عن تجربتهم" data-en="What our guests say about their experience">ما يقوله ضيوفنا عن تجربتهم</p>
+        <div class="customer-card">
+            <div class="cus-card reveal reveal-up" style="--delay: 0s">
+                <img src="cust-1.jfif" alt="Michel">
+                <h6>Michel T.</h6>
+                <div class="stars">★★★★★</div>
+                <p data-ar='"أمسية رائعة بكل المقاييس. السلمون المشوي كان مطبوخاً بإتقان والأجواء كانت ساحرة. سنعود بالتأكيد في ذكرى زواجنا."' data-en='"An absolutely wonderful evening. The Grilled Salmon was perfectly cooked and the ambiance was just magical. We will definitely be back for our anniversary."'>"أمسية رائعة بكل المقاييس. السلمون المشوي كان مطبوخاً بإتقان والأجواء كانت ساحرة. سنعود بالتأكيد في ذكرى زواجنا."</p>
+            </div>
+            <div class="cus-card reveal reveal-up" style="--delay: 0.15s">
+                <img src="cust-3.jfif" alt="Jessica">
+                <h6>Jessica M.</h6>
+                <div class="stars">★★★★★</div>
+                <p data-ar='"أفضل تجربة طعام منذ سنوات. باستا الكمأة كانت استثنائية، والطاقم جعلنا نشعر بمعاملة الضيوف الكبار من لحظة دخولنا."' data-en='"Best dining experience I have had in years. The Truffle Pasta was out of this world, and the staff made us feel like VIPs from the moment we walked in."'>"أفضل تجربة طعام منذ سنوات. باستا الكمأة كانت استثنائية، والطاقم جعلنا نشعر بمعاملة الضيوف الكبار من لحظة دخولنا."</p>
+            </div>
+            <div class="cus-card reveal reveal-up" style="--delay: 0.3s">
+                <img src="cust-2.jfif" alt="Richard">
+                <h6>Richard K.</h6>
+                <div class="stars">★★★★☆</div>
+                <p data-ar='"طعام رائع وأجواء جميلة. فوندو الشوكولاتة وحده يستحق الزيارة. أنصح به بشدة للمناسبات الخاصة."' data-en='"Incredible food and a beautiful atmosphere. The Chocolate Fondant dessert alone is worth the trip. Highly recommend for special occasions."'>"طعام رائع وأجواء جميلة. فوندو الشوكولاتة وحده يستحق الزيارة. أنصح به بشدة للمناسبات الخاصة."</p>
+            </div>
+        </div>
+    </section>
+    <br>
+    <hr>
+
+    <footer>
+        <h1 data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</h1>
+        <div class="footer-content">
+            <div class="footer-info">
+                <p data-ar="📍 شارع الذواقة 123، الرياض" data-en="📍 123 Gourmet Street, San Francisco, CA">📍 شارع الذواقة 123، الرياض</p>
+                <p>📞 +966 50 123 4567</p>
+                <p>✉️ hello@emberrestaurant.com</p>
+                <p data-ar="🕐 يومياً: 12:00 ظهراً – 11:00 مساءً" data-en="🕐 Mon–Sun: 12:00 PM – 11:00 PM">🕐 يومياً: 12:00 ظهراً – 11:00 مساءً</p>
+            </div>
+            <div class="footer-map">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.019237864779!2d-122.41941548468123!3d37.77492977975913!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c5f74b1bb%3A0x0!2zMzfCsDQ2JzI5LjgiTiAxMjLCsDI1JzA3LjYiVw!5e0!3m2!1sen!2sus!4v1616000000000!5m2!1sen!2sus"
+                    allowfullscreen=""
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+        <p class="rights" data-ar="© جميع الحقوق محفوظة 2026 — مطعم إمبر" data-en="© All rights reserved 2026 — Ember Restaurant">© جميع الحقوق محفوظة 2026 — مطعم إمبر</p>
+    </footer>
+
+    <script>
+        // Scroll reveal
+        const revealEls = document.querySelectorAll('.reveal');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const el = entry.target;
+                    const delay = el.style.getPropertyValue('--delay') || '0s';
+                    el.style.transitionDelay = delay;
+                    el.classList.add('visible');
+                    observer.unobserve(el);
+                }
+            });
+        }, { threshold: 0.15 });
+        revealEls.forEach(el => observer.observe(el));
+
+        // Language toggle
+        let currentLang = 'ar';
+
+        function toggleLang() {
+            currentLang = currentLang === 'ar' ? 'en' : 'ar';
+            const html = document.documentElement;
+            const btn = document.getElementById('lang-btn');
+
+            if (currentLang === 'en') {
+                html.setAttribute('lang', 'en');
+                html.setAttribute('dir', 'ltr');
+                btn.textContent = 'عربي';
+                document.querySelector('.hero-name').textContent = 'EMBER';
+            } else {
+                html.setAttribute('lang', 'ar');
+                html.setAttribute('dir', 'rtl');
+                btn.textContent = 'English';
+                document.querySelector('.hero-name').textContent = 'إمبر';
+            }
+
+            document.querySelectorAll('[data-ar]').forEach(el => {
+                el.textContent = currentLang === 'ar' ? el.dataset.ar : el.dataset.en;
+            });
+        }
+    </script>
+
+</body>
+</html>

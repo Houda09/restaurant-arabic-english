@@ -1,0 +1,441 @@
+/* Reset و Base */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100%;
+    background-color: #f5eee4;
+}
+
+
+/* =====================
+   LANGUAGE TOGGLE
+   ===================== */
+
+.lang-toggle {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    z-index: 1000;
+}
+
+.lang-toggle button {
+    background-color: #c07c29;
+    color: #fff8ee;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.lang-toggle button:hover {
+    background-color: #a36520;
+    transform: translateY(-1px);
+}
+
+/* =====================
+   HERO ANIMATIONS
+   ===================== */
+
+.hero{
+    position: relative;
+    background-image: url(conver\ img1.jfif);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: auto;
+    height: 520px;
+    display: flex;            
+    justify-content: center;  
+    align-items: center;     
+    text-align: center;        
+}
+
+.hero-name {
+    color: #f5c97a;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    opacity: 0;
+    animation: heroFadeUp 0.9s ease forwards 0.1s;
+}
+
+.hero-sub {
+    color: #fdf1e0;
+    font-size: 18px;
+    margin-top: 8px;
+    margin-bottom: 20px;
+    opacity: 0;
+    animation: heroFadeUp 0.9s ease forwards 0.5s;
+}
+
+/* Hero title slides up + fades in on load */
+.hero-title {
+    color: #fff5e6; 
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 50px;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: heroFadeUp 0.9s ease forwards 0.2s;
+}
+
+/* Hero button fades in slightly after the title */
+.hero-btn {
+    background-color: #c07c29; 
+    color: #fdf1e0; 
+    padding: 10px;
+    border-radius: 7px;
+    border: none;
+    width: 150px;
+    cursor: pointer;
+    opacity: 0;
+    animation: heroFadeUp 0.9s ease forwards 0.6s;
+
+    /* Smooth button hover transition */
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.hero-btn:hover {
+    background-color: #a36520;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(192, 124, 41, 0.35);
+}
+
+.hero-btn:active {
+    transform: translateY(0px);
+    box-shadow: none;
+}
+
+@keyframes heroFadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =====================
+   SCROLL REVEAL BASE
+   ===================== */
+
+.reveal {
+    opacity: 0;
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal-up {
+    transform: translateY(40px);
+}
+
+.reveal-left {
+    transform: translateX(-50px);
+}
+
+.reveal-right {
+    transform: translateX(50px);
+}
+
+/* When JS adds .visible, element animates in */
+.reveal.visible {
+    opacity: 1;
+    transform: translate(0, 0);
+}
+
+
+/* =====================
+   INTRO SECTION
+   ===================== */
+
+#intro {
+  display: flex;
+  align-items: center;  
+  gap: 150px;         
+  padding: 30px;
+  margin-top: 40px;
+}
+
+.description {
+    margin-left: 90px;
+    max-width: 500px;
+}
+
+.description h1{
+    margin-bottom: 20px;
+    color: #ad6e1b; 
+}
+
+.description p{
+    color: #ad6e1b; 
+}
+
+#intro img{
+    width: 460px;
+}
+
+hr{
+    color: #ad6e1b;
+}
+
+
+/* =====================
+   MENU SECTION
+   ===================== */
+
+.menu h1{
+    text-align: center;
+    color: #ad6e1b;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.cardss{
+  display: grid;
+  grid-template-columns: repeat(2, 270px);
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+
+.card {
+  color: #844d05; 
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(132,77,5,0.1); 
+  display: flex;
+  align-items: center;
+  background-color: #fff1e0;
+
+  /* Card hover transition */
+  transition: transform 0.3s ease, box-shadow 0.3s ease, opacity 0.7s ease;
+}
+
+/* Card hover: gentle lift + deeper shadow */
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(132, 77, 5, 0.18);
+}
+
+.card img{
+    width: 200px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+
+    /* Subtle image zoom on card hover */
+    transition: transform 0.4s ease;
+}
+
+.card:hover img {
+    transform: scale(1.04);
+}
+
+.card h6{
+    font-size: larger;
+}
+
+
+/* =====================
+   CUSTOMER SECTION
+   ===================== */
+
+.customer h1{
+    text-align: center;
+    color: #ad6e1b;
+}
+
+.customer-card{
+    display: grid;
+    grid-template-columns: repeat(3, 350px);
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.cus-card{
+  color: #844d05;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(132,77,5,0.1);
+  display: flex;
+  flex-direction: column;
+  background-color: #fff1e0;
+  height: 350px;
+
+  /* Card hover transition */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cus-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 24px rgba(132, 77, 5, 0.16);
+}
+
+.cus-card img{
+    width: 170px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto;
+}
+
+
+/* =====================
+   FOOTER
+   ===================== */
+
+footer {
+  display: flex;
+  flex-direction: column;   
+  align-items: center;     
+  padding: 40px 20px 20px;
+  background-color: #ad6e1b; 
+  color: #fff5e6; 
+}
+
+footer h1 {
+  margin-bottom: 25px;     
+  font-size: 28px;
+  color: #fff5e6; 
+}
+
+.footer-content {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.footer-info p {
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #fdf1e0;
+}
+
+.footer-map iframe {
+  width: 350px;
+  height: 200px;
+  border: none;
+  border-radius: 10px;
+}
+
+.rights {
+    font-size: 13px;
+    color: #fdf1e0;
+    opacity: 0.8;
+}
+
+
+.menu-sub {
+    text-align: center;
+    color: #ad6e1b;
+    font-size: 16px;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+.price {
+    display: inline-block;
+    margin-top: 10px;
+    background: #c07c29;
+    color: #fff8ee;
+    padding: 4px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.stars {
+    color: #c07c29;
+    font-size: 18px;
+    margin: 6px 0 10px;
+}
+
+.about-btn {
+    margin-top: 20px;
+    background-color: #c07c29;
+    color: #fdf1e0;
+    padding: 10px 24px;
+    border-radius: 7px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.about-btn:hover {
+    background-color: #a36520;
+    transform: translateY(-2px);
+}
+
+/* =====================
+   RESPONSIVE
+   ===================== */
+
+@media (max-width: 1024px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .customer-card {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    #intro {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+        margin-left: 0;
+        padding: 20px;
+    }
+    .cards {
+        grid-template-columns: 1fr;
+    }
+    .cardss {
+        grid-template-columns: 1fr;
+    }
+    .customer-card {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 28px;
+    }
+    .hero-btn {
+        width: 120px;
+    }
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    .reveal,
+    .hero-title,
+    .hero-btn,
+    .card,
+    .cus-card {
+        animation: none;
+        transition: none;
+        opacity: 1;
+        transform: none;
+    }
+}
